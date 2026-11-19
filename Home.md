@@ -6,6 +6,8 @@ Vehicles thought through to the last bolt: cars, bikes, boats and planes, a fuel
 
 **Minecraft 1.21.1 · NeoForge 21.1.266+ · needed on server and client**
 
+Download it from **[Modrinth](https://modrinth.com/mod/overthought-vehicles)** or **[CurseForge](https://www.curseforge.com/minecraft/mc-mods/overthought-vehicles)**.
+
 ## Start here
 
 - **[Getting Started](Getting-Started)**: from an empty workbench to your first drive
