@@ -4,11 +4,11 @@ Every vehicle has **24 parts** that wear, come off and go back on. A vehicle tha
 
 ## The Vehicle Lift
 
-```
-i i i      i = iron ingot
-I P I      I = block of iron
-I I I      P = piston
-```
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/recipes/recipe_vehicle_lift.png" width="264" alt="Vehicle Lift recipe"><br><sub><b>Vehicle Lift</b></sub></td>
+  </tr>
+</table>
 
 The lift raises a car so you can work underneath it. It has no window:
 
@@ -19,13 +19,33 @@ The lift raises a car so you can work underneath it. It has no window:
 
 Drive onto it and raise it: the platform comes up under the car and lifts it with its wheels hanging free.
 
+<table>
+  <tr>
+    <td align="center" width="100%"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/lift_car.jpg" alt="A car raised on the vehicle lift"></td>
+  </tr>
+</table>
+
 **Body repairs only happen on a raised lift.** Right-clicking a damaged car with an iron ingot does nothing on the road; drive it to the garage. A lowered lift doesn't count either, because nobody can get under a car standing on its wheels.
 
 Bikes go on the **Motorcycle Lift**, boats on the **Boat Cradle** and the plane on the **Aircraft Jack**.
 
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/recipes/recipe_motorcycle_lift.png" width="264" alt="Motorcycle Lift recipe"><br><sub><b>Motorcycle Lift</b></sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/recipes/recipe_boat_cradle.png" width="264" alt="Boat Cradle recipe"><br><sub><b>Boat Cradle</b></sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/recipes/recipe_aircraft_jack.png" width="264" alt="Aircraft Jack recipe"><br><sub><b>Aircraft Jack</b></sub></td>
+  </tr>
+</table>
+
 ## The service screen
 
 **Sneak and right-click** a vehicle (or click it with the **Diagnostic Clipboard**) to open the service window. The whole vehicle is on one page:
+
+<table>
+  <tr>
+    <td align="center" width="100%"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/menu_service.png" alt="The service screen"></td>
+  </tr>
+</table>
 
 - **Left:** the parts in the order they come off. Indented parts sit under the one above them. The bar shows its condition: green → yellow → red; a part that isn't fitted is grey with `—`.
 - **Right:** the selected part: what it does, its condition, what is in the way, and the state of the spare in your hand.
@@ -59,6 +79,13 @@ Cheap parts are cheap until they wear out the parts around them.
 
 A car's engine doesn't come out by hand, and the lift doesn't free it: it comes out from above with the **Engine Hoist**.
 
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/engine_hoist.jpg" alt="The engine hoist over an open bonnet"></td>
+    <td align="center" width="50%"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/engine_stand.jpg" alt="An engine on the stand"></td>
+  </tr>
+</table>
+
 1. Open the bonnet and take off the air filter, coils and spark plugs.
 2. Place the hoist at the nose of the car, facing it, so the boom comes over the bonnet.
 3. Click the hoist with an empty hand (or the engine, or **Remove** in the service screen): the engine comes up on the hook. A turbo comes off with it.
@@ -66,6 +93,35 @@ A car's engine doesn't come out by hand, and the lift doesn't free it: it comes 
 5. With the hook over an **Engine Stand**, click: the engine sits on the stand. Open it with the wrench and take out its insides one by one: **pistons**, **valves**, **head gasket** and **crankshaft**.
 
 On vehicles without a bonnet (bikes, boats, the plane) the engine comes off on the lift as before.
+
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/recipes/recipe_engine_hoist.png" width="264" alt="Engine Hoist recipe"><br><sub><b>Engine Hoist</b></sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/recipes/recipe_engine_stand.png" width="264" alt="Engine Stand recipe"><br><sub><b>Engine Stand</b></sub></td>
+  </tr>
+</table>
+
+Spare engine parts are made in a crafting table:
+
+<table>
+  <tr>
+    <td align="center" width="100%"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/fine_parts.jpg" alt="Pistons, valves, a head gasket, a crankshaft and other engine parts"></td>
+  </tr>
+</table>
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/recipes/recipe_pistons.png" width="264" alt="Pistons recipe"><br><sub><b>Pistons</b></sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/recipes/recipe_valves.png" width="264" alt="Valves recipe"><br><sub><b>Valves</b></sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/recipes/recipe_head_gasket.png" width="264" alt="Head Gasket recipe"><br><sub><b>Head Gasket</b></sub></td>
+  </tr>
+</table>
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/recipes/recipe_crankshaft.png" width="264" alt="Crankshaft recipe"><br><sub><b>Crankshaft</b></sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/recipes/recipe_timing_belt.png" width="264" alt="Timing Belt recipe"><br><sub><b>Timing Belt</b></sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/recipes/recipe_catalytic_converter.png" width="264" alt="Catalytic Converter recipe"><br><sub><b>Catalytic Converter</b></sub></td>
+  </tr>
+</table>
 
 ## Engines, fuels and tyres
 
@@ -84,6 +140,12 @@ The ninth is the **electric motor**. Fitting one turns the tank into a battery: 
 
 ## Diagnostic tools
 
+<table>
+  <tr>
+    <td align="center" width="100%"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/garage_tools.jpg" alt="The diagnostic tools in a garage"></td>
+  </tr>
+</table>
+
 | Tool | What it does |
 |------|--------------|
 | **OBD Tablet** | A chunky 3D workshop tablet. Hold it like a map: its screen shows the vehicle's fault codes (worst first), fuel, body and engine temperature, live. |
@@ -94,6 +156,39 @@ The ninth is the **electric motor**. Fitting one turns the tank into a battery: 
 | **Jumper Cables** | Start a vehicle with a flat battery. |
 | **Wrench** | Opens crates and engines on the stand, and sets the wheel alignment. |
 | **Toolbox** | A place to keep the tools. |
+
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/recipes/recipe_obd_scanner.png" width="264" alt="OBD Tablet recipe"><br><sub><b>OBD Tablet</b></sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/recipes/recipe_compression_tester.png" width="264" alt="Compression Tester recipe"><br><sub><b>Compression Tester</b></sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/recipes/recipe_dyno.png" width="264" alt="Dynamometer recipe"><br><sub><b>Dynamometer</b></sub></td>
+  </tr>
+</table>
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/recipes/recipe_drain_pan.png" width="264" alt="Drain Pan recipe"><br><sub><b>Drain Pan</b></sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/recipes/recipe_motor_oil.png" width="264" alt="Motor Oil recipe"><br><sub><b>Motor Oil</b></sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/recipes/recipe_brake_fluid.png" width="264" alt="Brake Fluid recipe"><br><sub><b>Brake Fluid</b></sub></td>
+  </tr>
+</table>
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/recipes/recipe_tyre_pump.png" width="264" alt="Tyre Pump recipe"><br><sub><b>Tyre Pump</b></sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/recipes/recipe_jumper_cables.png" width="264" alt="Jumper Cables recipe"><br><sub><b>Jumper Cables</b></sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/recipes/recipe_wrench.png" width="264" alt="Wrench recipe"><br><sub><b>Wrench</b></sub></td>
+  </tr>
+</table>
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/recipes/recipe_toolbox.png" width="264" alt="Toolbox recipe"><br><sub><b>Toolbox</b></sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td align="center" width="100%"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/menu_toolbox.png" alt="The toolbox screen"></td>
+  </tr>
+</table>
 
 Some common fault codes:
 

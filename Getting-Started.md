@@ -4,13 +4,19 @@ A vehicle is made in three steps: build its **parts** at the Vehicle Workbench, 
 
 ## 1. Vehicle Workbench: parts
 
-```
-I I I      I = iron ingot
-# C #      C = crafting table
-#   #      # = any planks
-```
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/recipes/recipe_vehicle_workbench.png" width="264" alt="Vehicle Workbench recipe"><br><sub><b>Vehicle Workbench</b></sub></td>
+  </tr>
+</table>
 
 Right-click it, pick a part from the list on the left, put the materials in the 3×3 grid and press **Build**. Missing materials show up in red.
+
+<table>
+  <tr>
+    <td align="center" width="100%"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/menu_workbench.png" alt="The Vehicle Workbench screen"></td>
+  </tr>
+</table>
 
 | Part | Materials |
 |------|-----------|
@@ -27,17 +33,35 @@ Each part can be built in three grades: **economy**, **standard** and **performa
 
 ## 2. Vehicle Workstation: the vehicle
 
-```
-P B P      P = paper,       B = blue dye
-I C I      I = iron ingot,  C = crafting table
-R D R      R = red dye,     D = block of iron
-```
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/recipes/recipe_vehicle_workstation.png" width="264" alt="Vehicle Workstation recipe"><br><sub><b>Vehicle Workstation</b></sub></td>
+  </tr>
+</table>
 
 The window lists every vehicle, shows a slowly turning 3D preview and a colour palette: the first box is the factory colour, then the 16 dyes. Below that are the materials: the parts from step 1 plus a few extra items for each vehicle. An engine or tyres shown in yellow are optional: leave them out and the vehicle comes without them, ready to fit later in the workshop.
+
+<table>
+  <tr>
+    <td align="center" width="100%"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/menu_workstation.png" alt="The Vehicle Workstation screen"></td>
+  </tr>
+</table>
 
 The grade of the parts you use carries over to the vehicle.
 
 ## 3. The crate
+
+<table>
+  <tr>
+    <td align="center" width="100%"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/crates.jpg" alt="Vehicle crates, closed and opening"></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/recipes/recipe_wrench.png" width="264" alt="Wrench recipe"><br><sub><b>Wrench</b></sub></td>
+  </tr>
+</table>
 
 The finished vehicle comes in a **Vehicle Crate**. Place it, then right-click it with a **Wrench** (four iron ingots in a crafting table). Every click lifts the lid a little more; on the fourth the lid comes off, the sides fall open and the vehicle stands where the crate was. If there is no room for the vehicle, the crate says so and stays shut.
 
@@ -46,6 +70,12 @@ Breaking a crate drops it with the vehicle still inside.
 ## 4. The key
 
 A vehicle will not start without its key (except in creative mode).
+
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/recipes/recipe_car_key.png" width="264" alt="Car Key recipe"><br><sub><b>Car Key</b></sub></td>
+  </tr>
+</table>
 
 - Craft a blank **Car Key** from black dye, redstone and an iron nugget.
 - Right-click the vehicle with the blank key: it is cut for that vehicle. If the vehicle already has a key and you hold it, you get a copy instead.

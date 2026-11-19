@@ -17,9 +17,21 @@
 - **Road feel:** the surface under the tyres has its own sound (gravel crunches, asphalt and stone hiss), and rough ground shakes the camera.
 - **Lights:** the headlights come on in the dark, and the brake lights when you brake.
 
+<table>
+  <tr>
+    <td align="center" width="100%"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/road_night.jpg" alt="Cars with their headlights on at night"></td>
+  </tr>
+</table>
+
 ## The dashboard
 
 While driving you see an analog dashboard:
+
+<table>
+  <tr>
+    <td align="center" width="100%"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/dashboard.jpg" alt="The analog dashboard while driving"></td>
+  </tr>
+</table>
 
 - **Speedometer**, scaled to the vehicle's own top speed
 - **Rev counter** and the current **gear**
@@ -36,6 +48,12 @@ Same keys as a car. W drives forward, S slows down and reverses, A and D steer. 
 
 ## Light Aircraft
 
+<table>
+  <tr>
+    <td align="center" width="100%"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/light_aircraft_far.jpg" alt="The light aircraft"></td>
+  </tr>
+</table>
+
 | Key | On the ground | In the air |
 |-----|---------------|------------|
 | W | Throttle | Power: holds the speed |
@@ -48,6 +66,12 @@ Same keys as a car. W drives forward, S slows down and reverses, A and D steer. 
 - Coming down too steeply or too fast is a crash. A bad one writes the plane off, and it goes up in flames.
 
 ## Helicopter
+
+<table>
+  <tr>
+    <td align="center" width="100%"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/helicopter_rider.jpg" alt="A player flying the helicopter"></td>
+  </tr>
+</table>
 
 | Key | Action |
 |-----|--------|

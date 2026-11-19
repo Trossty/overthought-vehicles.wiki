@@ -14,6 +14,12 @@
 ## Other mods
 
 - **Jade** and **WTHIT:** look at a vehicle to see its fuel or charge, body condition, worst part and mileage. Optional: without them the plugin simply doesn't load.
+
+<table>
+  <tr>
+    <td align="center" width="100%"><img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/jade_car.jpg" alt="The Jade tooltip on a car"></td>
+  </tr>
+</table>
 - **Energy:** cables, generators, the battery bank and machines use NeoForge's energy capability, so they connect to other mods' cables and machines.
 - **Fluids:** pipes, tanks, the pumpjack and the tanker use NeoForge's fluid capability and connect to other mods' pipes and tanks. Fuels carry the common `c:` tags (`c:crude_oil`, `c:diesel`, `c:gasoline`, `c:fuels/…`).
 - **Create:** petrol is a real fluid (`overthought_vehicles:petrol`), so Create's pipes and tanks can hold it through the same NeoForge fluid capability. Not yet tested in game against Create.

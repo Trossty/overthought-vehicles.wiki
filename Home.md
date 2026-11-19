@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/src/main/resources/assets/overthought_vehicles/icon.png" width="160" alt="Overthought Vehicles">
+<img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/docs/images/hero.jpg" alt="A muscle car, an off-roader, a pickup, a sport bike, a tanker truck and a helicopter on a grass field">
 
 # Overthought Vehicles
 
