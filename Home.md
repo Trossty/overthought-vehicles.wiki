@@ -1,4 +1,4 @@
-![Overthought Vehicles](https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/src/main/resources/assets/overthought_vehicles/icon.png)
+<img src="https://raw.githubusercontent.com/Trossty/overthought-vehicles/main/src/main/resources/assets/overthought_vehicles/icon.png" width="160" alt="Overthought Vehicles">
 
 # Overthought Vehicles
 
